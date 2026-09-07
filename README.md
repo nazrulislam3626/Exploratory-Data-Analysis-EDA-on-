@@ -1,8 +1,4 @@
-# Exploratory-Data-Analysis-EDA-on-
-
-
-
-# This assignment demonstrates Python basics, data structures, control structures, functions, and working with popular libraries such as NumPy and Pandas for data manipulation. The workflows can be reached at  Assignment-1.ipynb
+This assignment demonstrates Python basics, data structures, control structures, functions, and working with popular libraries such as NumPy and Pandas for data manipulation. The workflows can be reached at  Assignment-1.ipynb
 
 
 # Importance of NumPy and Pandas in Data science :
