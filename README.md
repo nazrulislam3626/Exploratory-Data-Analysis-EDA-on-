@@ -1,38 +1,38 @@
-This assignment demonstrates Python basics, data structures, control structures, functions, and working with popular libraries such as NumPy and Pandas for data manipulation. The workflows can be reached at  Assignment-1.ipynb
+# Python, NumPy and pandas Fundamentals
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?logo=googlecolab&logoColor=white)
 
-# Importance of NumPy and Pandas in Data science :
+A short foundations notebook covering the Python building blocks used in my later data and credit-risk projects.
 
+## What it covers
 
-Performance: NumPy arrays are significantly faster and more memory-efficient than Python's built-in lists for numerical operations, especially with large datasets.
+| Topic | Examples in the notebook |
+|---|---|
+| Python basics | Variables, control flow, a small Python program |
+| Data structures | Lists, list operations |
+| Functions and modules | A `multiply` function; `math` / `random` to generate numbers |
+| pandas | Generating a sales CSV, loading it into a DataFrame, inspecting the first rows |
+| NumPy | Mean, sum and standard deviation on arrays |
 
+## Why NumPy and pandas matter
 
-Mathematical Operations: They provide a vast collection of high-level mathematical functions to operate on these arrays, making complex calculations (like linear algebra, Fourier transforms, random number capabilities) straightforward and efficient.
+- **NumPy** gives fast, memory-efficient arrays and vectorised maths (linear algebra, random numbers). Most of the scientific Python stack, pandas included, is built on it.
+- **pandas** adds the DataFrame: a labelled, spreadsheet-like table that makes loading, cleaning, joining, reshaping and summarising data straightforward, with built-in handling of missing values.
 
+Together they are the base of almost every data-analysis workflow in Python.
 
-Foundation: Many other data science libraries, including Pandas, are built on top of NumPy, leveraging its array object and optimized operations.
-Pandas DataFrames:
+## How to run
 
+Open [`Assignment_1.ipynb`](Assignment_1.ipynb) and click *Open in Colab*, or locally:
 
-# Importance of Pandas in Data Science :
+```bash
+pip install -r requirements.txt
+jupyter notebook Assignment_1.ipynb
+```
 
+## Next steps
 
-Its primary data structure is the DataFrame, which is a two-dimensional, size-mutable, and potentially heterogeneous tabular data structure with labeled axes (rows and columns). Think of it like a spreadsheet or a SQL table.
-
-
-Data Handling: DataFrames excel at handling structured data, making it easy to load, clean, transform, and analyze data from various sources (CSV, Excel, SQL databases, etc.).
-
-
-Labeled Data: The labeled axes allow for intuitive data selection, filtering, and alignment by column names or row indices.
-
-
-Powerful Operations: Pandas provides rich functionalities for data manipulation, such as aggregation, merging, joining, reshaping, and time-series analysis.
-
-
-Missing Data Handling: It offers robust tools for identifying and handling missing data (NaN values).
-
-
-Exploratory Data Analysis (EDA): DataFrames are ideal for EDA, allowing data scientists to quickly inspect data, calculate descriptive statistics, and prepare data for visualization or machine learning models.
-
-
-In essence, NumPy provides the optimized numerical computation backbone, while Pandas offers the powerful and user-friendly tools for organizing, cleaning, and analyzing that numerical data in a tabular format. Together, they form the cornerstone of data manipulation and analysis workflows in Python for data science.
+These fundamentals are applied in:
+- [Exploratory Data Analysis and Visualization](https://github.com/nazrulislam3626/Exploratory-Data-Analysis-EDA-and-Data-Visualization-)
+- [Credit Risk Prediction using ML](https://github.com/nazrulislam3626/Credit-Risk-Prediction-using-Machine-Learning-Models)
+- [IFRS 9 ECL Modeling](https://github.com/nazrulislam3626/IFRS-9-Expected-Credit-Loss-ECL-Modeling-using-Advanced-Machine-Learning)
